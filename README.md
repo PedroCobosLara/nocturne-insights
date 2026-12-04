@@ -2,7 +2,7 @@
 Panel financiero estático. HTML, CSS y JavaScript; motor Java independiente para practicar cálculos con BigDecimal.
 
 ## Ejecutar
-Abre index.html con Live Server en VS Code (Windows/Linux). O visualiza el siguiente enlace: 
+Abre index.html con Live Server en VS Code (Windows/Linux). O visualiza el siguiente enlace:  https://pedrocoboslara.github.io/nocturne-insights/
 
 ## Datos
 LocalStorage por navegador y origen, sin login real ni sincronización. Exporta CSV como copia de seguridad. Importación Shopify parcial: solo EUR, pagados no cancelados, coste unitario común; revisar impuestos, descuentos generales, devoluciones y duplicados. Los gastos generales no se asignan a productos. El margen no incluye impuestos no registrados.
